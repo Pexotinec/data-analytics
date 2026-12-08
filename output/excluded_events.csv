@@ -1,0 +1,2 @@
+﻿event_id,user_id,event_time_original,module_original,action_original,status_original,session_id,time_fix,time_resolution_note,_source_row
+26274,137.0,1970-01-01 00:00:00,portal,login,error,7580,unresolved_1970_excluded,В сессии нет других событий с датой; дату и время восстановить нельзя. Строка исключена из аналитической выборки.,21814

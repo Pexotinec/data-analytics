@@ -1,0 +1,211 @@
+{
+  "period": {
+    "start": "2026-08-01",
+    "end": "2026-10-31",
+    "calendar_days": 92
+  },
+  "source_rows": {
+    "events_raw": 49992,
+    "users": 240,
+    "departments": 8
+  },
+  "deduplication": {
+    "events_after_exact_duplicate_removal": 49812,
+    "exact_duplicate_extra_rows_removed": 180,
+    "conflicting_event_id_groups": 0
+  },
+  "timestamps": {
+    "out_of_period_raw_unique_events": 30,
+    "year_2027_rows_repaired_exactly": 20,
+    "epoch_1970_rows": 10,
+    "epoch_dates_recovered_from_session": 9,
+    "epoch_rows_unrecoverable_and_excluded": 1,
+    "confirmed_pre_registration_events": 0
+  },
+  "cleaned": {
+    "in_period_events_including_flagged_burst": 49811,
+    "events_with_exact_time": 49802,
+    "events_with_date_only_recovery": 9,
+    "events_missing_user_id": 45,
+    "events_in_suspicious_burst": 2597
+  },
+  "activity": {
+    "events_before_burst_exclusion": 49811,
+    "events_after_burst_exclusion": 47214,
+    "sessions_before_burst_exclusion": 8895,
+    "sessions_after_burst_exclusion": 6298,
+    "unique_users_before_burst_exclusion": 221,
+    "unique_users_after_burst_exclusion": 221,
+    "active_registered_employees": 221,
+    "registered_employees": 240,
+    "active_share_registered": 0.9208333333333333,
+    "avg_dau_before": 57.17391304347826,
+    "avg_dau_after": 57.16304347826087,
+    "avg_dau_weekdays_before": 78.61538461538461,
+    "avg_dau_weekdays_after": 78.6,
+    "avg_dau_weekends_before": 5.555555555555555,
+    "avg_dau_weekends_after": 5.555555555555555,
+    "min_dau_after": 2,
+    "max_dau_after": 100,
+    "max_dau_date_after": "2026-10-13",
+    "wau_max_full_week_after": 171,
+    "wau_max_full_week_start": "2026-10-19",
+    "wau_max_full_week_registered_base": 240,
+    "wau_max_full_week_share_after": 0.7125,
+    "full_calendar_weeks": 12,
+    "partial_calendar_weeks": 2
+  },
+  "burst": {
+    "user_id": 137,
+    "event_date": "2026-09-23",
+    "events": 2597,
+    "module_values": "portal",
+    "actions": "login",
+    "statuses": "error",
+    "first_event_time": "2026-09-23 01:04:11",
+    "last_event_time": "2026-09-23 03:57:23",
+    "duration_minutes": 173.2,
+    "distinct_sessions": 2597,
+    "sessions_with_exactly_one_event": 2597,
+    "detection_rule": "login/error same known user and date; at least 100 rows"
+  },
+  "burst_effect": {
+    "sep23_dau_before": 83,
+    "sep23_dau_after": 82,
+    "wednesday_events_before": 12027,
+    "wednesday_events_after": 9430,
+    "hours_01_03_before": 2599,
+    "hours_01_03_after": 2,
+    "wau_week_2026_09_21_before": 154,
+    "wau_week_2026_09_21_after": 153
+  },
+  "user_137_other_activity": {
+    "events": 118,
+    "success_events": 118,
+    "distinct_dates": 11,
+    "first_date": "2026-08-12",
+    "last_date": "2026-10-09",
+    "successful_logins": 15,
+    "action_counts": {
+      "open_module": 34,
+      "send_message": 30,
+      "login": 15,
+      "view_dashboard": 14,
+      "ask_question": 11,
+      "download_file": 7,
+      "upload_audio": 3,
+      "start_translation": 2,
+      "upload_file": 2
+    }
+  },
+  "status": {
+    "in_period_success_events": 47136,
+    "in_period_error_events": 2675,
+    "error_unique_known_users": 56,
+    "in_period_login_error_events": 2599,
+    "in_period_other_error_events": 76,
+    "in_period_login_error_missing_user_id": 2,
+    "error_sessions": 2662,
+    "status_counts": {
+      "success": 47136,
+      "error": 2675
+    }
+  },
+  "sessions": {
+    "unique_sessions_after_event_dedup_raw": 8896,
+    "sessions_without_login": 0,
+    "sessions_with_multiple_users": 0
+  },
+  "department_laggard": {
+    "department_id": 8,
+    "department_name": "Управление строительства",
+    "active_period": 11,
+    "registered_period": 30,
+    "share_period": 0.36666666666666664,
+    "inactive_period": 19,
+    "active_october": 7,
+    "registered_october": 30,
+    "share_october": 0.23333333333333334,
+    "inactive_october": 23,
+    "events_october": 412,
+    "events_per_registered_october": 13.733333333333333,
+    "events_per_active_october": 58.857142857142854,
+    "inactive_october_position_counts": {
+      "Главный специалист": 3,
+      "Руководитель отдела": 2,
+      "Специалист": 18
+    }
+  },
+  "module_usage": [
+    {
+      "module": "dashboards",
+      "opens_all_events": 3623,
+      "open_events_with_known_user_id": 3619,
+      "open_events_missing_user_id": 4,
+      "unique_users_open_module": 211,
+      "events_any_action": 10987,
+      "unique_users_any_action": 211,
+      "open_user_count_difference_vs_any_action": 0
+    },
+    {
+      "module": "chat",
+      "opens_all_events": 3542,
+      "open_events_with_known_user_id": 3537,
+      "open_events_missing_user_id": 5,
+      "unique_users_open_module": 211,
+      "events_any_action": 15034,
+      "unique_users_any_action": 211,
+      "open_user_count_difference_vs_any_action": 0
+    },
+    {
+      "module": "ai_assistant",
+      "opens_all_events": 1678,
+      "open_events_with_known_user_id": 1674,
+      "open_events_missing_user_id": 4,
+      "unique_users_open_module": 197,
+      "events_any_action": 5916,
+      "unique_users_any_action": 197,
+      "open_user_count_difference_vs_any_action": 0
+    },
+    {
+      "module": "meeting_protocol",
+      "opens_all_events": 1290,
+      "open_events_with_known_user_id": 1288,
+      "open_events_missing_user_id": 2,
+      "unique_users_open_module": 189,
+      "events_any_action": 2956,
+      "unique_users_any_action": 189,
+      "open_user_count_difference_vs_any_action": 0
+    },
+    {
+      "module": "cloud",
+      "opens_all_events": 1073,
+      "open_events_with_known_user_id": 1070,
+      "open_events_missing_user_id": 3,
+      "unique_users_open_module": 179,
+      "events_any_action": 3208,
+      "unique_users_any_action": 179,
+      "open_user_count_difference_vs_any_action": 0
+    },
+    {
+      "module": "ai_reports",
+      "opens_all_events": 827,
+      "open_events_with_known_user_id": 827,
+      "open_events_missing_user_id": 0,
+      "unique_users_open_module": 180,
+      "events_any_action": 1697,
+      "unique_users_any_action": 180,
+      "open_user_count_difference_vs_any_action": 0
+    },
+    {
+      "module": "sync_translator",
+      "opens_all_events": 559,
+      "open_events_with_known_user_id": 559,
+      "open_events_missing_user_id": 0,
+      "unique_users_open_module": 169,
+      "events_any_action": 1118,
+      "unique_users_any_action": 169,
+      "open_user_count_difference_vs_any_action": 0
+    }
+  ]
+}

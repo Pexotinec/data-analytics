@@ -1,0 +1,157 @@
+{
+ "events_clean": 49811,
+ "events_burst": 2597,
+ "active_users": 221,
+ "registered": 240,
+ "q1": {
+  "dept": "Управление строительства",
+  "registered": 30,
+  "active_period": 11,
+  "share_period": 36.7,
+  "active_oct": 7,
+  "registered_oct": 30,
+  "share_oct": 23.3,
+  "share_aug": 38.1,
+  "share_sep": 22.2,
+  "epr": 37.0,
+  "epa": 101.0,
+  "others_epr_min": 156.6,
+  "others_epr_max": 311.7,
+  "others_epr_median": 204.8,
+  "others_oct_min": 73.5,
+  "others_oct_max": 92.9,
+  "others_oct_min_name": "Управление образования",
+  "others_period_min": 100.0,
+  "never_active": 19,
+  "events_share_of_portal_pct": 2.4,
+  "employees_share_pct": 12.5
+ },
+ "q2": {
+  "first_date": "2026-09-15",
+  "opens": 827,
+  "generations": 870,
+  "errors": 76,
+  "error_rate_pct": 8.7,
+  "users": 180,
+  "users_share_pct": 81.4,
+  "users_repeat": 161,
+  "gen_per_user_median": 5.0,
+  "incident_date": "2026-10-07",
+  "incident_errors": 32,
+  "incident_generations": 46,
+  "incident_rate_pct": 70,
+  "incident_from": "09:56:24",
+  "incident_to": "18:58:37",
+  "incident_users": 19,
+  "incident_success_inside": 10,
+  "incident_user_retry_ok": 6,
+  "rest_errors": 44,
+  "rest_generations": 824,
+  "rest_rate_pct": 5.3,
+  "other_modules_errors": 0,
+  "w_first": {
+   "generations": 43,
+   "users": 38
+  },
+  "w_last": {
+   "generations": 168,
+   "users": 94
+  },
+  "full_first": {
+   "week": "2026-09-21",
+   "generations": 89,
+   "users": 67
+  },
+  "full_last": {
+   "week": "2026-10-19",
+   "generations": 143,
+   "users": 90
+  },
+  "week_incident_rate_pct": 24.3,
+  "other_weeks_rate_min": 3.4,
+  "other_weeks_rate_max": 7.8
+ },
+ "q3": {
+  "sessions": [
+   1209,
+   873,
+   381,
+   334
+  ],
+  "users": [
+   189,
+   184,
+   158,
+   150
+  ],
+  "sessions_lost_pct": [
+   null,
+   27.8,
+   56.4,
+   12.3
+  ],
+  "users_lost_pct": [
+   null,
+   2.6,
+   14.1,
+   5.1
+  ],
+  "sessions_lost": [
+   null,
+   336,
+   492,
+   47
+  ],
+  "worst_step": "Сформировал протокол",
+  "errors_in_module": 0,
+  "end_to_end_sessions_pct": 27.6,
+  "export_after_generate_pct": 87.7,
+  "stuck_sessions": 492,
+  "stuck_users": 164,
+  "stuck_users_never_generated": 26
+ },
+ "q4": {
+  "A_cohort": 128,
+  "A_lost": 19,
+  "A_pct": 14.8,
+  "B_eligible": 221,
+  "B_lost": 42,
+  "B_pct": 19.0,
+  "C_gone": 35,
+  "C_pct": 15.8,
+  "ever_active": 221,
+  "A_events_median": 20.0,
+  "A_days_max": 5,
+  "A_by_dept": {
+   "Управление образования": 4,
+   "Управление сельского хозяйства": 4,
+   "Управление экономики": 3,
+   "Управление здравоохранения": 3,
+   "Управление строительства": 2,
+   "Аппарат акима": 1,
+   "Управление цифровизации": 1,
+   "Управление финансов": 1
+  },
+  "A_first_week_events_lost_median": 20.0,
+  "A_first_week_events_stay_median": 24.0,
+  "cohort_share_min_after": 78.9,
+  "cohort_share_max_after": 82.8
+ },
+ "q5": {
+  "burst_user": 137,
+  "burst_events": 2597,
+  "burst_from": "2026-09-23 01:04:11",
+  "burst_to": "2026-09-23 03:57:23",
+  "burst_minutes": 173,
+  "burst_per_min": 15.0,
+  "burst_sessions": 2597,
+  "login_total": 8895,
+  "login_errors_other": 2,
+  "u_last_before": "2026-09-11",
+  "u_first_after": "2026-09-28",
+  "u_gap_days": 17,
+  "u_days_active": 11,
+  "null_user_events": 45,
+  "same_second_events": 4
+ }
+}

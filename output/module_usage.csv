@@ -1,0 +1,8 @@
+﻿module,opens_all_events,open_events_with_known_user_id,open_events_missing_user_id,unique_users_open_module,events_any_action,unique_users_any_action,open_user_count_difference_vs_any_action
+dashboards,3623,3619,4,211,10987,211,0
+chat,3542,3537,5,211,15034,211,0
+ai_assistant,1678,1674,4,197,5916,197,0
+meeting_protocol,1290,1288,2,189,2956,189,0
+cloud,1073,1070,3,179,3208,179,0
+ai_reports,827,827,0,180,1697,180,0
+sync_translator,559,559,0,169,1118,169,0

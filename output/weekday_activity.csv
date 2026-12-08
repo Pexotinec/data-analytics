@@ -1,0 +1,8 @@
+﻿weekday_en,events_before_exclusion,unique_users_before_exclusion,sessions_before_exclusion,events_after_exclusion,unique_users_after_exclusion,sessions_after_exclusion,weekday_ru
+Monday,8942,198,1202,8942,198,1202,Понедельник
+Tuesday,9172,195,1213,9172,195,1213,Вторник
+Wednesday,12027,195,3856,9430,195,1259,Среда
+Thursday,9020,194,1199,9020,194,1199,Четверг
+Friday,9269,194,1243,9269,194,1243,Пятница
+Saturday,826,66,104,826,66,104,Суббота
+Sunday,555,53,78,555,53,78,Воскресенье

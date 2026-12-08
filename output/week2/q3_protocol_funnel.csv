@@ -1,0 +1,5 @@
+﻿step,step_ru,sessions,users,sessions_lost_vs_prev,sessions_lost_pct_vs_prev,sessions_pct_of_first,users_lost_vs_prev,users_lost_pct_vs_prev,users_pct_of_first
+open_module,Открыл модуль,1209,189,,,100.0,,,100.0
+upload_audio,Загрузил запись,873,184,336,27.8,72.2,5,2.6,97.4
+generate_protocol,Сформировал протокол,381,158,492,56.4,31.5,26,14.1,83.6
+export_protocol,Скачал протокол,334,150,47,12.3,27.6,8,5.1,79.4
